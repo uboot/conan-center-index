@@ -1,0 +1,7 @@
+sources:
+  "1.28.10":
+    url: "https://gitlab.freedesktop.org/gstreamer/gst-plugins-rs/-/archive/gstreamer-1.28.10/gst-plugins-rs-gstreamer-1.28.10.tar.bz2"
+    sha256: "117927484ab7531073276b374d0269c1ed7e2d3ccbd461dfcdcf9f64001a8833"
+  "1.26.11":
+    url: "https://gitlab.freedesktop.org/gstreamer/gst-plugins-rs/-/archive/gstreamer-1.26.11/gst-plugins-rs-gstreamer-1.26.11.tar.bz2"
+    sha256: "b73fb69e6ed8e75cdf711a9105e2c908c34808793de98f0cd6a825f95a9e5be3"
